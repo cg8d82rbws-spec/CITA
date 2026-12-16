@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1650 1100">
+<defs>
+<linearGradient id="sun" x2=".8" y2="1"><stop stop-color="#ffe9db"/><stop offset=".55" stop-color="#f7bab0"/><stop offset="1" stop-color="#c76574"/></linearGradient>
+<linearGradient id="glass"><stop stop-color="#fff9eb" stop-opacity=".8"/><stop offset=".24" stop-color="#fff" stop-opacity=".1"/><stop offset=".9" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff4e9" stop-opacity=".8"/></linearGradient>
+<g id="wine" stroke="#fff8e6" stroke-width="6" stroke-linejoin="round">
+<path d="M-112 0 Q-234 282 0 322 Q234 282 112 0 Z M0 322V539 L-102 560H102L0 539" fill="url(#glass)"/>
+<path d="M-133 145Q-129 281 0 312Q129 281 133 145Q-22 198 -133 145" fill="#ab344d" stroke="none"/>
+<path d="M-105 104Q-125 217 -74 242" fill="none" stroke-width="10" stroke-linecap="round"/>
+</g>
+<path id="star" fill="#fff5d8" d="M0 -52Q4 -4 38 0Q4 4 0 52Q-4 4 -38 0Q-4 -4 0 -52"/>
+</defs>
+<path fill="url(#sun)" d="M0 0H1650V1100H0Z"/>
+<circle cx="1170" cy="538" r="395" fill="#ffe2bd" opacity=".6"/>
+<path fill="#aa3750" opacity=".24" d="M0 1040L1650 634V1100H0Z"/>
+<use href="#wine" transform="translate(961 339) rotate(17) scale(.89)"/>
+<use href="#wine" transform="translate(1202 327) rotate(-17) scale(.89)"/>
+<path fill="#a43351" d="M1082 296C1050 264 981 236 1016 196Q1050 162 1082 209Q1115 162 1148 196C1183 236 1115 264 1082 296"/>
+<use href="#star" x="790" y="339"/><use href="#star" x="1430" y="585"/><use href="#star" transform="translate(1353 284) scale(.5)"/><use href="#star" x="1028" y="695"/>
+</svg>

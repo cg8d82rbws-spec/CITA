@@ -1,0 +1,18 @@
+{
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build && wrangler d1 migrations apply DB --local -y && wrangler dev --local",
+    "build": "node build.mjs",
+    "test": "node build.mjs && node test.mjs && node form-test.mjs",
+    "check": "npm test && wrangler deploy --dry-run --config wrangler.json",
+    "deploy": "node scripts/deploy.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.173.1"
+  },
+  "name": "cita-dating",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  }
+}
