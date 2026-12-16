@@ -1,0 +1,16 @@
+dist/
+node_modules/
+.wrangler/
+.dev.vars*
+.env*
+*.log
+*.zip
+*.xlsx
+*.sqlite*
+*.pem
+*.key
+*.backup
+*CITA-admin*
+wrangler.generated.json
+secrets*.json
+.DS_Store
