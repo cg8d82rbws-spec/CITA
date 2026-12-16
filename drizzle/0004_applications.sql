@@ -1,1 +1,0 @@
-CREATE TABLE application_count (id INTEGER PRIMARY KEY, total INTEGER NOT NULL);

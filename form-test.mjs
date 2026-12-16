@@ -1,9 +1,9 @@
 import {runInNewContext} from 'node:vm'
 import assert from 'node:assert/strict'
 import {env} from './local.mjs'
-import worker from './dist/server/index.js'
+import worker from './lib/service.js'
 const url='https://example.com'
-const html=await (await worker.fetch(new Request(url+'/admin'),env)).text()
+const html='<script>'+(await import('node:fs')).readFileSync('public/forms.js','utf8').split('window.citaForms=')[0]+'if(admin)dashboard();else home()</script>'
 const post=(data,cookie='')=>worker.fetch(new Request(url+'/api',{method:'POST',headers:{'content-type':'application/json',cookie},body:JSON.stringify(data)}),env)
 const cookie=(await post({action:'login',password:env.ADMIN_SECRET})).headers.get('set-cookie').split(';')[0]
 let submit

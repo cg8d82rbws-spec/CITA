@@ -1,4 +1,4 @@
-import worker from './dist/server/index.js'
+import worker from './lib/service.js'
 import {env} from './local.mjs'
 import assert from 'node:assert/strict'
 let cookie=''
@@ -126,7 +126,7 @@ const posterA=await call('publishPoster',payload,true)
 const posterB=await call('publishPoster',{...payload,title:'발산 안내'},true)
 const ids=async()=> (await call('posters')).map(p=>p.id)
 assert.deepEqual(await ids(),[posterA.id,posterB.id])
-const getPoster=id=>worker.fetch(new Request('https://example.com/posters/'+id),env)
+const getPoster=id=>worker.fetch(new Request('https://example.com/api/posters/'+id),env)
 const jpeg=await getPoster(posterA.id)
 assert.equal(jpeg.status,200)
 assert.deepEqual(Buffer.from(await jpeg.arrayBuffer()),image)
